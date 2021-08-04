@@ -1,1 +1,1 @@
-you will get a nice girl
+you will get a nice girl like diana
